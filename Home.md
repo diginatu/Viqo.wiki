@@ -1,6 +1,8 @@
 Viqo の wikiへようこそ
 ================
 
+![Viqo](images/Viqo.png)
+
 Viqo のはじめかた
 ---------------
 
