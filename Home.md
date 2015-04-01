@@ -1,7 +1,7 @@
 Viqo の wikiへようこそ
 ================
 
-![Viqo](images/Viqo.png)
+![Viqo](https://raw.githubusercontent.com/wiki/diginatu/Viqo/images/Viqo.png)
 
 Viqo のはじめかた
 ---------------
