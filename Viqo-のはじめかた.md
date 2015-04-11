@@ -2,6 +2,8 @@
 
 [Visual Studio 2013 の Visual C++ 再頒布可能パッケージ](http://www.microsoft.com/ja-jp/download/details.aspx?id=40784)
 
+**Windows で、ログイン出来ない場合、[OpenSSL](https://www.openssl.org/related/binaries.html)をインストールしてlibeay32.dllとssleay32.dllを実行ファイルと同一フォルダまたは system32 フォルダに入れると動くようです。**
+
 
 ## ニコニコ動画はログイン制ですので、アカウントの設定をする必要があります
 
