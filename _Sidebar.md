@@ -16,3 +16,4 @@
 
 開発
 - [パッケージ化方法](https://github.com/diginatu/Viqo/wiki/%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E5%8C%96%E6%96%B9%E6%B3%95)
+- [コントリビュート](https://github.com/diginatu/Viqo/wiki/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%83%88)
