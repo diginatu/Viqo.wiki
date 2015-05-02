@@ -7,6 +7,8 @@
 
 [放送取得・自動枠取り](https://github.com/diginatu/Viqo/wiki/%E6%94%BE%E9%80%81%E5%8F%96%E5%BE%97%E3%83%BB%E8%87%AA%E5%8B%95%E6%9E%A0%E5%8F%96%E3%82%8A)
 
+[セーブデータ](https://github.com/diginatu/Viqo/wiki/%E3%82%BB%E3%83%BC%E3%83%96%E3%83%87%E3%83%BC%E3%82%BF)
+
 [コマンド機能](https://github.com/diginatu/Viqo/wiki/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E6%A9%9F%E8%83%BD)
 - [放送開始通知](https://github.com/diginatu/Viqo/wiki/%E6%94%BE%E9%80%81%E9%96%8B%E5%A7%8B%E9%80%9A%E7%9F%A5)
 - [次枠移動時にブラウザでも開く](https://github.com/diginatu/Viqo/wiki/%E6%AC%A1%E6%9E%A0%E7%A7%BB%E5%8B%95%E6%99%82%E3%81%AB%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%A7%E3%82%82%E9%96%8B%E3%81%8F)
