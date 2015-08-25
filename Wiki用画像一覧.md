@@ -3,7 +3,7 @@ window
 
 https://raw.githubusercontent.com/wiki/diginatu/Viqo/images/Viqo.png
 
-https://raw.githubusercontent.com/wiki/diginatu/Viqo/images/followcommunity.png
+https://raw.githubusercontent.com/wiki/diginatu/Viqo/images/searchnotifybroad.png
 
 https://raw.githubusercontent.com/wiki/diginatu/Viqo/images/setting.png
 
