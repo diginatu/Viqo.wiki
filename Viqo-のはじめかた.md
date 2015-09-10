@@ -1,11 +1,18 @@
 ## 1. [ダウンロードはこちらから](https://github.com/diginatu/Viqo/releases)
 
-  **Windows で、DLLが足りませんと言ったエラーが出る場合、以下のライブラリをインストールする必要があります。**
+  ダウンロードしたらインストールする。
+
+### Windows
+
+  Windows では、以下の手順が必要になる場合があります。
+
+  + DLLが足りませんと言ったエラーが出る場合、以下のライブラリをインストールする必要があります。
 
   [Visual Studio 2013 の Visual C++ 再頒布可能パッケージ](http://www.microsoft.com/ja-jp/download/details.aspx?id=40784)
 
-  **Windows で、ログイン出来ない場合、[OpenSSL](https://www.openssl.org/related/binaries.html)をインストールして   libeay32.dllとssleay32.dllを実行ファイルと同一フォルダまたは system32 フォルダに入れると動くようです。**
-  ファイル移動はしなくていいとか言ってる人もいた
+  + コメビュをつかってログインする場合、[OpenSSL](https://www.openssl.org/related/binaries.html)をインストールして   libeay32.dllとssleay32.dllを実行ファイルと同一フォルダまたは system32 フォルダに入れる必要があります。
+
+  ファイル移動はしなくていいかも
 
 ## 2. Viqoが使えるように設定をする
 
