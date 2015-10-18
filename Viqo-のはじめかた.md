@@ -10,7 +10,7 @@
 
   [Visual Studio 2013 の Visual C++ 再頒布可能パッケージ](http://www.microsoft.com/ja-jp/download/details.aspx?id=40784)
 
-  + コメビュをつかってログインする場合、[OpenSSL](https://www.openssl.org/related/binaries.html)をインストールして   libeay32.dllとssleay32.dllを実行ファイルと同一フォルダまたは system32 フォルダに入れる必要があります。
+  + 現状では[OpenSSL](https://www.openssl.org/)をインストールする必要があります。
 
   ファイル移動はしなくていいかも
 
