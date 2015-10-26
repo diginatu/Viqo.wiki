@@ -3,7 +3,7 @@ Viqo の wiki へようこそ
 
 wiki では Github のアカウントを持っていて、 Viqo に貢献したいと思う方ならだれでも編集できます。
 
-Viqo の情報を共有するため、ぜひ書いてください。
+Viqo の情報を共有しましょう。
 
 ## [ダウンロード](https://github.com/diginatu/Viqo/releases)
 
