@@ -1,7 +1,7 @@
 
 [Home](https://github.com/diginatu/Viqo/wiki)
 
-[Viqoのはじめかた](https://github.com/diginatu/Viqo/wiki/Viqo-%E3%81%AE%E3%81%AF%E3%81%98%E3%82%81%E3%81%8B%E3%81%9F)
+[ダウンロードから導入まで](https://github.com/diginatu/Viqo/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%8B%E3%82%89%E5%B0%8E%E5%85%A5%E3%81%BE%E3%81%A7)
 
 [画面説明](https://github.com/diginatu/Viqo/wiki/%E7%94%BB%E9%9D%A2%E8%AA%AC%E6%98%8E)
 
