@@ -20,3 +20,4 @@
 - [パッケージ化方法](https://github.com/diginatu/Viqo/wiki/%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E5%8C%96%E6%96%B9%E6%B3%95)
 - [コントリビュート](https://github.com/diginatu/Viqo/wiki/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%83%88)
 - [Wiki用画像一覧](https://github.com/diginatu/Viqo/wiki/Wiki%E7%94%A8%E7%94%BB%E5%83%8F%E4%B8%80%E8%A6%A7)
+- [実装・修正予定の機能・バグ](https://github.com/diginatu/Viqo/wiki/%E5%AE%9F%E8%A3%85%E3%83%BB%E4%BF%AE%E6%AD%A3%E4%BA%88%E5%AE%9A%E3%81%AE%E6%A9%9F%E8%83%BD%E3%83%BB%E3%83%90%E3%82%B0)
