@@ -5,9 +5,11 @@
 
 [画面説明](https://github.com/diginatu/Viqo/wiki/%E7%94%BB%E9%9D%A2%E8%AA%AC%E6%98%8E)
 
-[メニュー説明](https://github.com/diginatu/Viqo/wiki/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%AA%AC%E6%98%8E)
+[メニュー](https://github.com/diginatu/Viqo/wiki/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%AA%AC%E6%98%8E)
 
-[放送取得・自動枠取り](https://github.com/diginatu/Viqo/wiki/%E6%94%BE%E9%80%81%E5%8F%96%E5%BE%97%E3%83%BB%E8%87%AA%E5%8B%95%E6%9E%A0%E5%8F%96%E3%82%8A)
+- [放送開始サーチ](https://github.com/diginatu/Viqo/wiki/%E6%94%BE%E9%80%81%E9%96%8B%E5%A7%8B%E3%82%B5%E3%83%BC%E3%83%81)
+
+- [放送取得・自動枠取り](https://github.com/diginatu/Viqo/wiki/%E6%94%BE%E9%80%81%E5%8F%96%E5%BE%97%E3%83%BB%E8%87%AA%E5%8B%95%E6%9E%A0%E5%8F%96%E3%82%8A)
 
 [セーブデータ](https://github.com/diginatu/Viqo/wiki/%E3%82%BB%E3%83%BC%E3%83%96%E3%83%87%E3%83%BC%E3%82%BF)
 
